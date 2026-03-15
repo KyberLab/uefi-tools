@@ -57,7 +57,7 @@ function set_cross_compile
 	else
 	    case "$PLATFORM_ARCH" in
 		AARCH64)
-		    TEMP_CROSS_COMPILE=aarch64-linux-gnu- ;;
+		    TEMP_CROSS_COMPILE=aarch64-none-elf- ;;
 		ARM)
 		    TEMP_CROSS_COMPILE=arm-linux-gnueabihf- ;;
 		IA32)
